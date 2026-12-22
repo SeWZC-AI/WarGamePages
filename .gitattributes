@@ -1,0 +1,2 @@
+* -text -diff linguist-generated
+.gitattributes text eol=lf diff -linguist-generated

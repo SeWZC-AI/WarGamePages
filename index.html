@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>战旗长歌</title>
+    <link rel="icon" href="favicon.ico">
+    <link href="_framework/dotnet.fjxrc3ocjz.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-i9oqmRyXJM1pRSgsqnuFLhBE/dJ5HgiEnFTwzzKu4m0=" />
+    <script type="importmap">{
+  "imports": {
+    "./_content/Avalonia.Browser/avalonia.js": "./_content/Avalonia.Browser/avalonia.any8b4vand.js",
+    "./_content/Avalonia.Browser/storage.js": "./_content/Avalonia.Browser/storage.k4mu1sgwde.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.fjxrc3ocjz.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.6757qcvuum.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.v2rwe8u38b.js",
+    "./audio.js": "./audio.onaab95y83.js",
+    "./main.js": "./main.vs65x0qest.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_content/Avalonia.Browser/avalonia.any8b4vand.js": "sha256-mrPI9CPAHa3epXsl1z0zmkdGVNE7G1DRMVEhgbNrys0=",
+    "./_content/Avalonia.Browser/avalonia.js": "sha256-mrPI9CPAHa3epXsl1z0zmkdGVNE7G1DRMVEhgbNrys0=",
+    "./_content/Avalonia.Browser/storage.js": "sha256-hFxHshAyW0dalPN/t2WpnGNKDRul9BVsY6qTZ4gR1Rg=",
+    "./_content/Avalonia.Browser/storage.k4mu1sgwde.js": "sha256-hFxHshAyW0dalPN/t2WpnGNKDRul9BVsY6qTZ4gR1Rg=",
+    "./_framework/dotnet.fjxrc3ocjz.js": "sha256-i9oqmRyXJM1pRSgsqnuFLhBE/dJ5HgiEnFTwzzKu4m0=",
+    "./_framework/dotnet.js": "sha256-i9oqmRyXJM1pRSgsqnuFLhBE/dJ5HgiEnFTwzzKu4m0=",
+    "./_framework/dotnet.native.6757qcvuum.js": "sha256-7m9MVvWBRmmlmOEebhwBe091vqX1YB+Ics9r75TwyOk=",
+    "./_framework/dotnet.native.js": "sha256-7m9MVvWBRmmlmOEebhwBe091vqX1YB+Ics9r75TwyOk=",
+    "./_framework/dotnet.runtime.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
+    "./_framework/dotnet.runtime.v2rwe8u38b.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
+    "./audio.js": "sha256-dNOkluz9ORp0QNcY2MXX/h6YQs72Ql0buJkAbc3qYsg=",
+    "./audio.onaab95y83.js": "sha256-dNOkluz9ORp0QNcY2MXX/h6YQs72Ql0buJkAbc3qYsg=",
+    "./main.js": "sha256-r5KQZgGpRegfK2U/yd3RrLxizhgLSdlkHXsidmyh5ro=",
+    "./main.vs65x0qest.js": "sha256-r5KQZgGpRegfK2U/yd3RrLxizhgLSdlkHXsidmyh5ro="
+  }
+}</script>
+    <script type="module" src="main.vs65x0qest.js"></script>
+    <style>
+        html, body { margin: 0; overflow: hidden; overscroll-behavior: none; background: #081925; }
+        #game {
+            position: fixed;
+            inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+            touch-action: none;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+        }
+        #loading {
+            position: absolute; inset: 0; display: grid; place-items: center;
+            pointer-events: none;
+            font: bold 1.6rem serif; letter-spacing: .15em; color: #ffdb8b;
+        }
+    </style>
+</head>
+<body>
+    <div id="game"></div>
+    <div id="loading">战旗长歌</div>
+</body>
+</html>
